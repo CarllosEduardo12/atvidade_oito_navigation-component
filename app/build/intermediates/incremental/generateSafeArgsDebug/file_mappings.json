@@ -1,0 +1,1 @@
+[{"navFile":"src\\main\\res\\navigation\\nav_graph.xml","javaFiles":["com.example.bookstore.fragments.HomeFragmentDirections","com.example.bookstore.fragments.CatalogFragmentDirections","com.example.bookstore.fragments.FavoritesFragmentDirections","com.example.bookstore.fragments.BookDetailFragmentArgs"]}]
